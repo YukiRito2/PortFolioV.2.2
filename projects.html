@@ -1,17 +1,14 @@
 <!DOCTYPE html>
-<html lang="en" light-mode="dark">
+<html lang="es" light-mode="dark">
 
 <head>
-    <title>John Doe | Projects</title>
+    <title>Pablo Talaverano | Proyectos</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- SEO -->
-    <meta name="keywords" content="free portfolio template,portfolio template, portfolio website template, open source and contribution to open source" />
-    <meta name="description" content="This project serves as a free and beautiful portfolio template for everyone who needs the perfect portfolio. Anyone can showcase their work including moocs, education, projects, experience,etc. to the world." />
-
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G6D61F5TL4"></script>
+    <meta name="keywords" content="Pablo Talaverano, portafolio, desarrollador web, React, TypeScript, Tailwind CSS, Python, redes, ciberseguridad, Roblox" />
+    <meta name="description" content="Portafolio de Pablo Talaverano: desarrollo web con React y TypeScript, redes y ciberseguridad, automatización con Python y juegos interactivos para directos." />
 
     <!-- Robot.txt -->
     <meta name="robots" content="index,follow" />
@@ -19,19 +16,19 @@
     <meta name="AdsBot-Google" content="index,follow" />
 
     <!-- Open Graph for Social Media -->
-    <meta property="og:site_name" content="https://portfolio.smaranjitghose.codes/projects.html" />
-    <meta property="og:title" content="John Doe | Projects" />
-    <meta property="og:description" content="This project serves as a free and beautiful portfolio template for everyone who needs the perfect portfolio. Anyone can showcase their work including moocs, education, projects, experience,etc. to the world." />
+    <meta property="og:site_name" content="https://yukirito2.github.io/PortFolioV.2.2/projects.html" />
+    <meta property="og:title" content="Pablo Talaverano | Proyectos" />
+    <meta property="og:description" content="Portafolio de Pablo Talaverano: desarrollo web con React y TypeScript, redes y ciberseguridad, automatización con Python y juegos interactivos para directos." />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://portfolio.smaranjitghose.codes/projects.html" />
+    <meta property="og:url" content="https://yukirito2.github.io/PortFolioV.2.2/projects.html" />
     <meta name="twitter:card" content="summary" />
 
     <!-- Twitter Posts -->
-    <meta name="twitter:site" content="https://portfolio.smaranjitghose.codes/projects.html" />
+    <meta name="twitter:site" content="https://yukirito2.github.io/PortFolioV.2.2/projects.html" />
 
-    <meta name="application-name" content="John Doe | Projects" />
-    <meta name="apple-mobile-web-app-title" content="John Doe | Projects" />
-    <meta name="summary" content="An open source project aimed at providing free and beautiful templates to everyone for building their portfolio websites and showcase their work to the world." />
+    <meta name="application-name" content="Pablo Talaverano | Proyectos" />
+    <meta name="apple-mobile-web-app-title" content="Pablo Talaverano | Proyectos" />
+    <meta name="summary" content="Portafolio de Pablo Talaverano: desarrollo web con React y TypeScript, redes y ciberseguridad, automatización con Python y juegos interactivos para directos." />
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css" integrity="sha512-+4zCK9k+qNFUR5X+cKL9EIR+ZOhtIloNl9GIKS57V1MyNsYpYcUrUeQc9vNfzsWfV28IaLL3i96P9sdNyeRssA==" crossorigin="anonymous" />
 
@@ -45,20 +42,12 @@
     <link rel="stylesheet" href="assets/css/preloader.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
     <link rel="stylesheet" type="text/css" href="assets/css/project.css" />
+    <link rel="stylesheet" type="text/css" href="assets/css/projects-grid.css" />
     <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
     <link rel="stylesheet" href="assets/css/cursor.css">
     <link id='favicon' rel="icon" href="assets/images/favicon.png" type="image/png">
     <!--Favicon-->
     <script defer src="./assets/js/dynamicTitle.js"></script>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-M11CMZ12Q"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-M11CMZ12Q');
-    </script>
 </head>
 
 <body class="no-scroll-preload">
@@ -70,7 +59,6 @@
             <div class="electron-omega"></div>
 		</div>
    </div>
-add 
 
     <div class="container pt-5" style="width: 100%; min-height: 80%">
         <section style="height: 70vh">
@@ -299,18 +287,21 @@ add
                     <div class="dropdown col-md-6 d-flex mt-5 flex-column text-center justify-content-center animate__animated animate__zoomIn animate__delay-1s">
                         <h2 class="main-heading mb-0 projects_head">Mis <span class="my_projects">Proyectos</span></h2>
                         <p class="pre-heading font-weight-bolder" class="mb-0 mt-3 text-center animate__animated animate__zoomIn animate__delay-2s">
-                          Mis proyectos hacen uso de una amplia variedad de herramientas tecnológicas.                         </p>
+                          <span id="projectTotal"></span> proyectos de desarrollo web, redes y ciberseguridad, automatización con Python y juegos para directos.</p>
                     </div>
                 </div>
             </div>
         </section>
     </div>
 
-    <div class="project-box" style="padding: 20px;">
-        <div class="row page-content projectcards">
-            <!-- Dynamic project card -->
+    <section class="projects-section" aria-label="Lista de proyectos">
+        <div class="projects-toolbar">
+            <div class="project-filters" role="group" aria-label="Filtrar por categoría"></div>
+            <input id="projectSearch" class="project-search" type="search" placeholder="Buscar por nombre o tecnología…" aria-label="Buscar proyectos">
         </div>
-    </div>
+        <div class="projectcards"></div>
+        <p class="project-empty" hidden>No hay proyectos que coincidan con la búsqueda.</p>
+    </section>
 
      <!--Cursor-->
      <div class="cursor-dot-outline"></div>

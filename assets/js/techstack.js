@@ -6,53 +6,63 @@ const techStackCards = document.querySelector(".techstack-box");
 const techStack = [
   {
     langImage: "assets/images/techstack-page/html.png",
-    langName: "HyperText Markup Language",
-    langDesc: "<li>The HyperText Markup Language, or HTML is the standard markup language for documents designed to be displayed in a web browser</li>",
+    langName: "HTML",
+    langDesc: "<li>Estructura semántica y accesible en todas mis webs, desde los primeros proyectos hasta las landings para negocios.</li>",
   },
   {
     langImage: "assets/images/techstack-page/css.png",
-    langName: "Cascading Style Sheets",
-    langDesc: "<li>Cascading Style Sheets is a style sheet language used for describing the presentation of a document written in a markup language such as HTML</li>",
+    langName: "CSS / SCSS",
+    langDesc: "<li>Maquetación responsive, animaciones y temas claro/oscuro.</li>",
   },
   {
     langImage: "assets/images/techstack-page/javascript.png",
     langName: "JavaScript",
-    langDesc: "<li>JavaScript, often abbreviated JS, is a programming language that is one of the core technologies of the World Wide Web, alongside HTML and CSS</li>",
+    langDesc: "<li>Lógica de herramientas sin dependencias (quizzes de redes, Neon Snake) y frontends con APIs propias.</li>",
   },
   {
-    langImage: "assets/images/techstack-page/node.png",
-    langName: "Node",
-    langDesc: "<li>Node.js is an open-source, cross-platform, back-end JavaScript runtime environment that runs on the V8 engine and executes JavaScript code outside a web browser</li>",
-  },
-  {
-    langImage: "assets/images/techstack-page/python.png",
-    langName: "Python",
-    langDesc: "<li>Python is an interpreted high-level general-purpose programming language</li>",
-  },
-  {
-    langImage: "assets/images/techstack-page/cpp.png",
-    langName: "C++",
-    langDesc: "<li>C++ is a general-purpose programming language created by Bjarne Stroustrup as an extension of the C programming language, or C with Classes</li>",
-  },
-  {
-    langImage: "assets/images/techstack-page/git.png",
-    langName: "Git",
-    langDesc: "<li>Git is software for tracking changes in any set of files, usually used for coordinating work among programmers collaboratively developing source code during software development.</li>",
-  },
-  {
-    langImage: "assets/images/techstack-page/bootstrap.png",
-    langName: "Bootstrap",
-    langDesc: "<li>Bootstrap is a free and open-source CSS framework directed at responsive, mobile-first front-end web development</li>",
+    langImage: "assets/images/techstack-page/typescript.svg",
+    langName: "TypeScript",
+    langDesc: "<li>Base de mis proyectos React recientes y de la app de facturación (frontend y backend).</li>",
   },
   {
     langImage: "assets/images/techstack-page/react.png",
     langName: "React",
-    langDesc: "<li>React is a free and open-source front-end JavaScript library for building user interfaces based on UI components</li>",
+    langDesc: "<li>Webs para negocios como Ecuanet, Joggys Tours y Celina Studio, con Vite y Framer Motion.</li>",
   },
   {
-    langImage:"assets/images/techstack-page/c.png",
-    langName:"C",
-    langDesc:"<li>C is a general-purpose, procedural computer programming language supporting structured programming, lexical variable scope, and recursion, with a static type system</li>"
+    langImage: "assets/images/techstack-page/tailwindcss.svg",
+    langName: "Tailwind CSS",
+    langDesc: "<li>Sistema de estilos de casi todos mis proyectos React.</li>",
+  },
+  {
+    langImage: "assets/images/techstack-page/node.png",
+    langName: "Node.js / Express",
+    langDesc: "<li>APIs y servidores puente: cotizador con PostgreSQL y JWT, conexión TikTok Live → Roblox.</li>",
+  },
+  {
+    langImage: "assets/images/techstack-page/python.png",
+    langName: "Python",
+    langDesc: "<li>Automatización y utilidades: OCR en pantalla, Selenium, Tkinter, MoviePy, procesamiento de imágenes.</li>",
+  },
+  {
+    langImage: "assets/images/techstack-page/postgresql.svg",
+    langName: "Bases de datos",
+    langDesc: "<li>PostgreSQL, MySQL y SQLite en proyectos con backend.</li>",
+  },
+  {
+    langImage: "assets/images/techstack-page/php.svg",
+    langName: "PHP",
+    langDesc: "<li>Sistemas de gestión: sistema de ventas y tienda con carrito.</li>",
+  },
+  {
+    langImage: "assets/images/techstack-page/figma.svg",
+    langName: "Figma",
+    langDesc: "<li>Diseño de interfaces y prototipos antes de programar.</li>",
+  },
+  {
+    langImage: "assets/images/techstack-page/git.png",
+    langName: "Git y GitHub",
+    langDesc: "<li>Control de versiones y despliegues en GitHub Pages, Vercel y Netlify.</li>",
   },
 ];
 
